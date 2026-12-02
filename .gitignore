@@ -1,3 +1,4 @@
 *.png
-SuperSecretAPIKeys.secret
+*.secret
 pictures/
+!NotSoSecretAPIKeys.secret
