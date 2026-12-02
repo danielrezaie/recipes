@@ -1,4 +1,4 @@
-0# Khorsht-e Gheymeh
+# Khorsht-e Gheymeh
 ## Ingredients
 * Gheymeh
 * Potato 
